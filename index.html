@@ -1,177 +1,917 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Student Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Hi, I'm Hiya Pahari. Applied AI Engineer focused on Computer Vision, Autonomous Systems and Production AI.">
+
+    <meta name="theme-color" content="#F5F3ED">
+
+    <title>Hiya Pahari — Applied AI Engineer</title>
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- Navigation Bar -->
-  <header>
-    <nav class="navbar">
-      <a href="#" class="logo">YourName<span>.</span></a>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Journey</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+    <!-- Cursor Effects -->
+    <canvas id="sand-canvas"></canvas>
+    <div class="cursor-dot"></div>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <span class="badge">Open to Internships & Collaborations</span>
-      <h1>Hi, I'm <span>Your Name</span></h1>
-      <p>
-        A Computer Science student and aspiring developer passionate about building clean, 
-        interactive web experiences from scratch.
-      </p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn btn-primary">See My Projects</a>
-        <a href="#contact" class="btn btn-outline">Contact Me</a>
-      </div>
-    </div>
-  </section>
+    <!-- Navigation -->
+    <header class="header">
 
-  <!-- About Section -->
-  <section id="about" class="section">
-    <div class="container">
-      <h2>About Me</h2>
-      <p class="section-desc">
-        I am currently learning modern web development and exploring how design and code come together. 
-        When I'm not studying or debugging CSS, I enjoy participating in hackathons and building small side projects.
-      </p>
-      <div class="skills">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>Responsive Design</span>
-        <span>Git & GitHub</span>
-        <span>Problem Solving</span>
-        <span>UI Basics</span>
-      </div>
-    </div>
-  </section>
+        <nav class="navbar">
 
-  <!-- Projects Section with Thumbnails -->
-  <section id="projects" class="section bg-alt">
-    <div class="container">
-      <h2>Featured Projects</h2>
-      <div class="project-grid">
-        
-        <article class="card">
-          <img src="https://placehold.co" alt="Project One Screenshot" class="card-img">
-          <div class="card-body">
-            <h3>Personal Task Tracker</h3>
-            <p>A clean layout built to organize daily study goals and homework assignments using semantic HTML and CSS Grid.</p>
-            <div class="card-links">
-              <a href="#">Live Demo &rarr;</a>
-              <a href="#">Source Code</a>
+            <a href="#home" class="logo">
+                HP<span>.</span>
+            </a>
+
+            <div class="nav-center">
+                <a href="#about">About</a>
+                <a href="#work">Selected Work</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
             </div>
-          </div>
-        </article>
 
-        <article class="card">
-          <img src="https://placehold.co" alt="Project Two Screenshot" class="card-img">
-          <div class="card-body">
-            <h3>Product Landing Page</h3>
-            <p>A responsive promotional webpage featuring custom pricing cards, smooth scrolling, and mobile-first styling.</p>
-            <div class="card-links">
-              <a href="#">Live Demo &rarr;</a>
-              <a href="#">Source Code</a>
+            <a href="mailto:YOUR_EMAIL@gmail.com" class="nav-availability">
+                <span class="availability-dot"></span>
+                Available for opportunities
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-noise"></div>
+
+            <div class="hero-content">
+
+                <div class="hero-intro reveal">
+                    <span class="eyebrow">
+                        <span class="line"></span>
+                        COMPUTER SCIENCE · ENGINEERING
+                    </span>
+                </div>
+
+                <h1 class="hero-title reveal">
+
+                    Building things<br>
+                    that <span class="serif-italic">think,</span><br>
+                    move & <span class="serif-italic accent">matter.</span>
+
+                </h1>
+
+                <div class="hero-bottom reveal">
+
+                    <div class="hero-description">
+
+                        <p>
+                            Hi, I'm <strong>Hiya Pahari.</strong>
+                            An aspiring Applied AI Engineer exploring the
+                            intersection of intelligent systems, computer vision,
+                            autonomous technologies and real-world engineering.
+                        </p>
+
+                    </div>
+
+                    <div class="hero-actions">
+
+                        <a href="#work" class="button button-dark">
+                            Explore my work
+                            <span>↗</span>
+                        </a>
+
+                        <a href="#contact" class="text-link">
+                            Let's connect <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
             </div>
-          </div>
-        </article>
 
-        <article class="card">
-          <img src="https://placehold.co" alt="Project Three Screenshot" class="card-img">
-          <div class="card-body">
-            <h3>College Club Website</h3>
-            <p>A multi-section event and announcement page designed for a student coding club to showcase upcoming workshops.</p>
-            <div class="card-links">
-              <a href="#">Live Demo &rarr;</a>
-              <a href="#">Source Code</a>
+
+            <div class="hero-index">
+
+                <span>01 / 04</span>
+
+                <span class="hero-index-line"></span>
+
+                <span>SCROLL TO EXPLORE</span>
+
             </div>
-          </div>
-        </article>
 
-      </div>
-    </div>
-  </section>
 
-  <!-- Experience & Education Timeline -->
-  <section id="experience" class="section">
-    <div class="container">
-      <h2>Experience & Education</h2>
-      <div class="timeline">
-        
-        <div class="timeline-item">
-          <span class="timeline-date">2025 – Present</span>
-          <h3>Frontend Web Development Learner</h3>
-          <h4>Self-Paced & Online Bootcamps</h4>
-          <p>Building responsive layouts, practicing Flexbox and CSS Grid, and publishing open-source beginner projects on GitHub.</p>
+            <div class="hero-decoration">
+                <span>AI</span>
+                <span>+</span>
+                <span>ENGINEERING</span>
+            </div>
+
+        </section>
+
+
+        <!-- MARQUEE -->
+        <div class="marquee">
+
+            <div class="marquee-track">
+
+                <span>COMPUTER VISION</span>
+                <span class="marquee-star">✳</span>
+
+                <span>AUTONOMOUS SYSTEMS</span>
+                <span class="marquee-star">✳</span>
+
+                <span>APPLIED AI</span>
+                <span class="marquee-star">✳</span>
+
+                <span>ROBOTICS</span>
+                <span class="marquee-star">✳</span>
+
+                <span>PRODUCTION ENGINEERING</span>
+                <span class="marquee-star">✳</span>
+
+                <span>COMPUTER VISION</span>
+                <span class="marquee-star">✳</span>
+
+                <span>AUTONOMOUS SYSTEMS</span>
+                <span class="marquee-star">✳</span>
+
+                <span>APPLIED AI</span>
+                <span class="marquee-star">✳</span>
+
+            </div>
+
         </div>
 
-        <div class="timeline-item">
-          <span class="timeline-date">2024 – Present</span>
-          <h3>B.Tech / B.Sc. in Computer Science</h3>
-          <h4>Your University or College Name</h4>
-          <p>Coursework in Programming Fundamentals, Data Structures, and Web Technologies. Active member of the campus tech club.</p>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">01 — THE PERSON BEHIND THE CODE</span>
+
+                    <h2>
+                        Curious by nature.<br>
+                        <span class="serif-italic">Engineer by choice.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-left reveal">
+
+                        <div class="about-number">01</div>
+
+                        <p class="about-large">
+
+                            I don't just want to understand how technology
+                            works. I want to understand how far it can go.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-right reveal">
+
+                        <p>
+                            I'm a Computer Science undergraduate at
+                            VIT-AP University, interested in building
+                            intelligent systems that solve problems beyond
+                            the screen.
+                        </p>
+
+                        <p>
+                            My work spans computer vision, deep learning,
+                            federated learning, autonomous systems and
+                            full-stack engineering. I enjoy moving between
+                            research, experimentation and physical
+                            prototyping.
+                        </p>
+
+                        <p>
+                            From training vision models for medical
+                            applications to working on autonomous drone
+                            systems, I'm interested in the entire process:
+                            understanding a problem, engineering a solution
+                            and making it work in the real world.
+                        </p>
+
+                        <a href="#contact" class="underlined-link">
+                            A little more about me <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SKILLS -->
+                <div class="skills-area reveal">
+
+                    <div class="skills-heading">
+
+                        <span class="eyebrow">WHAT I WORK WITH</span>
+
+                        <span class="skills-note">
+                            A constantly evolving toolkit.
+                        </span>
+
+                    </div>
+
+
+                    <div class="skills-grid">
+
+                        <div class="skill-category">
+
+                            <span class="skill-index">01</span>
+
+                            <h3>Artificial Intelligence</h3>
+
+                            <div class="skill-tags">
+                                <span>Python</span>
+                                <span>PyTorch</span>
+                                <span>Deep Learning</span>
+                                <span>Computer Vision</span>
+                                <span>YOLO</span>
+                                <span>Transformers</span>
+                                <span>Federated Learning</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-category">
+
+                            <span class="skill-index">02</span>
+
+                            <h3>Engineering & Systems</h3>
+
+                            <div class="skill-tags">
+                                <span>C++</span>
+                                <span>Java</span>
+                                <span>ROS / Robotics</span>
+                                <span>Autonomous Systems</span>
+                                <span>Embedded Systems</span>
+                                <span>OpenCV</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-category">
+
+                            <span class="skill-index">03</span>
+
+                            <h3>Development & Infrastructure</h3>
+
+                            <div class="skill-tags">
+                                <span>Next.js</span>
+                                <span>React</span>
+                                <span>FastAPI</span>
+                                <span>PostgreSQL</span>
+                                <span>Docker</span>
+                                <span>Git</span>
+                                <span>Linux</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="skill-category">
+
+                            <span class="skill-index">04</span>
+
+                            <h3>Research & Exploration</h3>
+
+                            <div class="skill-tags">
+                                <span>Medical AI</span>
+                                <span>Cryptography</span>
+                                <span>Blockchain</span>
+                                <span>Privacy-Preserving ML</span>
+                                <span>Model Evaluation</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SELECTED WORK -->
+        <section class="work section" id="work">
+
+            <div class="section-container">
+
+                <div class="work-heading reveal">
+
+                    <div>
+
+                        <span class="eyebrow">02 — SELECTED WORK</span>
+
+                        <h2>
+                            Ideas into <span class="serif-italic">reality.</span>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        A selection of projects, experiments and
+                        engineering explorations.
+                    </p>
+
+                </div>
+
+
+                <div class="project-list">
+
+
+                    <!-- PROJECT 01 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-visual cansight-visual">
+
+                            <div class="visual-label">01 / RESEARCH</div>
+
+                            <div class="cansight-art">
+
+                                <div class="scan-ring ring-one"></div>
+                                <div class="scan-ring ring-two"></div>
+
+                                <div class="scan-core">
+                                    <span>Λ</span>
+                                </div>
+
+                                <div class="scan-label scan-label-one">
+                                    MEDICAL AI
+                                </div>
+
+                                <div class="scan-label scan-label-two">
+                                    FEDERATED LEARNING
+                                </div>
+
+                            </div>
+
+                            <span class="visual-arrow">↗</span>
+
+                        </div>
+
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span>01 / RESEARCH & DEVELOPMENT</span>
+                                <span>2026</span>
+                            </div>
+
+                            <h3>CanSight <span>Λ</span></h3>
+
+                            <p>
+                                Privacy-preserving medical AI combining
+                                federated learning, vision transformers
+                                and cryptographic security for
+                                histopathology image classification.
+                                Exploring blockchain-based data provenance
+                                and research integrity.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>PyTorch</span>
+                                <span>ViT</span>
+                                <span>Flower</span>
+                                <span>Homomorphic Encryption</span>
+                                <span>Hyperledger Fabric</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <span>MEDICAL AI · PRIVACY ENGINEERING</span>
+                                <span class="project-arrow">↗</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PROJECT 02 -->
+                    <article class="project-card reverse reveal">
+
+                        <div class="project-visual rudra-visual">
+
+                            <div class="visual-label">02 / AUTONOMOUS SYSTEMS</div>
+
+                            <div class="drone-art">
+
+                                <div class="drone-circle"></div>
+
+                                <div class="drone-cross">
+                                    <span></span>
+                                    <span></span>
+                                </div>
+
+                                <div class="drone-center">R</div>
+
+                                <div class="drone-coordinate">
+                                    26°08' N<br>
+                                    91°70' E
+                                </div>
+
+                                <div class="drone-caption">
+                                    HYBRID AIR–WATER SYSTEM
+                                </div>
+
+                            </div>
+
+                            <span class="visual-arrow">↗</span>
+
+                        </div>
+
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span>02 / HARDWARE ENGINEERING</span>
+                                <span>2026</span>
+                            </div>
+
+                            <h3>Project RUDRA</h3>
+
+                            <p>
+                                A hybrid air–water defence drone
+                                developed through an engineering
+                                collaboration. Involved in mission
+                                planning, hardware assembly, system
+                                integration and flight testing.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Drone Systems</span>
+                                <span>Mission Planning</span>
+                                <span>CUAV</span>
+                                <span>Flight Testing</span>
+                                <span>Hardware Integration</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <span>ROBOTICS · AUTONOMOUS SYSTEMS</span>
+                                <span class="project-arrow">↗</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PROJECT 03 -->
+                    <article class="project-card reveal">
+
+                        <div class="project-visual ladss-visual">
+
+                            <div class="visual-label">03 / COMPUTER VISION</div>
+
+                            <div class="vision-art">
+
+                                <div class="vision-frame">
+
+                                    <div class="vision-box">
+                                        <span>OBJECT DETECTED</span>
+                                    </div>
+
+                                    <div class="vision-crosshair"></div>
+
+                                </div>
+
+                                <div class="vision-status">
+                                    <span class="availability-dot"></span>
+                                    LIVE DETECTION
+                                </div>
+
+                                <div class="vision-coordinate">
+                                    AI CO-PILOT / SYSTEM 01
+                                </div>
+
+                            </div>
+
+                            <span class="visual-arrow">↗</span>
+
+                        </div>
+
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span>03 / HACKATHON PROJECT</span>
+                                <span>2026</span>
+                            </div>
+
+                            <h3>L-ADSS</h3>
+
+                            <p>
+                                An AI Co-Pilot system developed for
+                                Smart India Hackathon, integrating
+                                real-time computer vision and
+                                human-motion understanding for
+                                intelligent assistance.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>YOLOv8</span>
+                                <span>MediaPipe</span>
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>Computer Vision</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <span>AI · REAL-TIME INTELLIGENCE</span>
+                                <span class="project-arrow">↗</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- PROJECT 04 -->
+                    <article class="project-card reverse reveal">
+
+                        <div class="project-visual shrijana-visual">
+
+                            <div class="visual-label">04 / SOFTWARE ARCHITECTURE</div>
+
+                            <div class="shrijana-art">
+
+                                <div class="shrijana-main">
+                                    S
+                                </div>
+
+                                <div class="shrijana-node node-one">AI</div>
+                                <div class="shrijana-node node-two">01</div>
+                                <div class="shrijana-node node-three">ED</div>
+                                <div class="shrijana-node node-four">∞</div>
+
+                                <div class="shrijana-caption">
+                                    INTEGRATED EDUCATION ECOSYSTEM
+                                </div>
+
+                            </div>
+
+                            <span class="visual-arrow">↗</span>
+
+                        </div>
+
+
+                        <div class="project-info">
+
+                            <div class="project-meta">
+                                <span>04 / PLATFORM ENGINEERING</span>
+                                <span>2026</span>
+                            </div>
+
+                            <h3>Shrijana</h3>
+
+                            <p>
+                                An integrated intelligent education
+                                ecosystem designed around a national-scale
+                                Classes 1–12 architecture, bringing together
+                                multiple interconnected educational systems.
+                            </p>
+
+                            <div class="project-tech">
+                                <span>Next.js</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                                <span>PostgreSQL</span>
+                                <span>System Architecture</span>
+                            </div>
+
+                            <div class="project-footer">
+                                <span>FULL-STACK · SYSTEM DESIGN</span>
+                                <span class="project-arrow">↗</span>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="work-note reveal">
+
+                    <span>MORE EXPERIMENTS, RESEARCH & IDEAS IN PROGRESS.</span>
+
+                    <span>ALWAYS BUILDING SOMETHING.</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- EXPERIENCE -->
+        <section class="experience section" id="experience">
+
+            <div class="section-container">
+
+                <div class="section-heading reveal">
+
+                    <span class="eyebrow">03 — THE JOURNEY</span>
+
+                    <h2>
+                        Learning by <span class="serif-italic">doing.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="experience-layout">
+
+
+                    <div class="experience-intro reveal">
+
+                        <p>
+                            Every experience has been an opportunity
+                            to explore something new, challenge my
+                            understanding and build something tangible.
+                        </p>
+
+                        <span class="experience-location">
+                            CURRENTLY BASED IN INDIA
+                        </span>
+
+                    </div>
+
+
+                    <div class="timeline">
+
+
+                        <div class="timeline-item reveal">
+
+                            <div class="timeline-date">
+                                JUN — JUL 2026
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <span class="timeline-type">
+                                    INTERNSHIP
+                                </span>
+
+                                <h3>Centre for Drone Technology</h3>
+
+                                <h4>IIT Guwahati</h4>
+
+                                <p>
+                                    Worked on Project RUDRA, contributing
+                                    to drone assembly, mission planning,
+                                    hardware integration and flight testing
+                                    under the guidance of the research team.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="timeline-item reveal">
+
+                            <div class="timeline-date">
+                                2025 — PRESENT
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <span class="timeline-type">
+                                    RESEARCH & DEVELOPMENT
+                                </span>
+
+                                <h3>Applied AI & Computer Vision</h3>
+
+                                <h4>Independent Projects & Research</h4>
+
+                                <p>
+                                    Exploring deep learning, medical image
+                                    classification, federated learning,
+                                    privacy-preserving AI and intelligent
+                                    system architectures.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="timeline-item reveal">
+
+                            <div class="timeline-date">
+                                2024 — PRESENT
+                            </div>
+
+                            <div class="timeline-content">
+
+                                <span class="timeline-type">
+                                    EDUCATION
+                                </span>
+
+                                <h3>B.Tech — Computer Science & Engineering</h3>
+
+                                <h4>VIT-AP University</h4>
+
+                                <p>
+                                    Building a foundation in computer
+                                    science, algorithms, systems,
+                                    software development and emerging
+                                    engineering technologies.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- BEYOND CODE -->
+        <section class="personal section">
+
+            <div class="section-container personal-grid">
+
+                <div class="personal-heading reveal">
+
+                    <span class="eyebrow">A LITTLE BEYOND ENGINEERING</span>
+
+                    <h2>
+                        More than<br>
+                        <span class="serif-italic">just code.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="personal-content reveal">
+
+                    <p>
+                        I read. I write. I question things.
+                        I get interested in subjects I knew
+                        nothing about yesterday.
+                    </p>
+
+                    <p>
+                        I'm drawn to stories, psychology, crime,
+                        technology and the endless amount of
+                        things there are left to learn.
+                    </p>
+
+                    <p class="personal-emphasis">
+                        Curiosity is probably my most consistent
+                        personality trait.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+
+            <div class="section-container">
+
+                <div class="contact-inner reveal">
+
+                    <span class="eyebrow">04 — WHAT'S NEXT?</span>
+
+                    <h2>
+                        Have something<br>
+                        <span class="serif-italic">interesting in mind?</span>
+                    </h2>
+
+                    <p>
+                        I'm always interested in meaningful projects,
+                        research collaborations, engineering challenges
+                        and opportunities to build something worthwhile.
+                    </p>
+
+
+                    <a href="mailto:YOUR_EMAIL@gmail.com"
+                        class="contact-button">
+
+                        <span>Let's talk</span>
+
+                        <span class="contact-arrow">↗</span>
+
+                    </a>
+
+
+                    <div class="contact-bottom">
+
+                        <span>OPEN TO THE RIGHT OPPORTUNITIES.</span>
+
+                        <span>INDIA · AVAILABLE GLOBALLY</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-inner">
+
+            <a href="#home" class="footer-logo">
+                HP<span>.</span>
+            </a>
+
+            <p>
+                Designed with intention. Built with curiosity.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="YOUR_GITHUB_URL" target="_blank"
+                    rel="noopener noreferrer">GitHub ↗</a>
+
+                <a href="YOUR_LINKEDIN_URL" target="_blank"
+                    rel="noopener noreferrer">LinkedIn ↗</a>
+
+                <a href="mailto:YOUR_EMAIL@gmail.com">Email ↗</a>
+
+            </div>
+
+            <span class="footer-copyright">
+                © 2026 HIYA PAHARI
+            </span>
+
         </div>
 
-        <div class="timeline-item">
-          <span class="timeline-date">Summer 2024</span>
-          <h3>Student Volunteer & Event Coordinator</h3>
-          <h4>Annual College Tech Fest</h4>
-          <p>Helped organize beginner coding challenges and assisted over 100 participants with setup and troubleshooting.</p>
-        </div>
+    </footer>
 
-      </div>
-    </div>
-  </section>
 
-  <!-- Styled Contact Form Section -->
-  <section id="contact" class="section bg-alt">
-    <div class="container">
-      <h2>Get In Touch</h2>
-      <p class="section-desc">Have a question, project idea, or internship opportunity? Send me a message below.</p>
-      
-      <!-- Note: Replace action="#" with a free form endpoint like Formspree.io to receive real emails -->
-      <form class="contact-form" action="#" method="POST">
-        <div class="form-group">
-          <label for="name">Your Name</label>
-          <input type="text" id="name" name="name" placeholder="Alex Rivera" required>
-        </div>
-        
-        <div class="form-group">
-          <label for="email">Your Email</label>
-          <input type="email" id="email" name="email" placeholder="alex@example.com" required>
-        </div>
-        
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
-        </div>
-        
-        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="socials">
-        <a href="#">GitHub</a>
-        <a href="#">LinkedIn</a>
-        <a href="mailto:youremail@example.com">Email</a>
-      </div>
-      <p class="copyright">&copy; 2026 Your Name. Built with HTML & CSS.</p>
-    </div>
-  </footer>
+    <script src="script.js"></script>
 
 </body>
+
 </html>
