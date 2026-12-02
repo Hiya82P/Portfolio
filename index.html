@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Portfolio</title>
+  <title>Your Name | Student Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,10 +11,11 @@
   <!-- Navigation Bar -->
   <header>
     <nav class="navbar">
-      <a href="#" class="logo">YourName.</a>
+      <a href="#" class="logo">YourName<span>.</span></a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Journey</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -23,9 +24,16 @@
   <!-- Hero Section -->
   <section class="hero">
     <div class="hero-content">
+      <span class="badge">Open to Internships & Collaborations</span>
       <h1>Hi, I'm <span>Your Name</span></h1>
-      <p>A passionate Web Developer & Designer building clean, user-friendly websites.</p>
-      <a href="#projects" class="btn">View My Work</a>
+      <p>
+        A Computer Science student and aspiring developer passionate about building clean, 
+        interactive web experiences from scratch.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">See My Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
     </div>
   </section>
 
@@ -33,59 +41,135 @@
   <section id="about" class="section">
     <div class="container">
       <h2>About Me</h2>
-      <p>
-        I am a creative problem solver who loves turning ideas into reality on the web. 
-        Currently focused on building responsive, accessible websites using HTML and CSS.
+      <p class="section-desc">
+        I am currently learning modern web development and exploring how design and code come together. 
+        When I'm not studying or debugging CSS, I enjoy participating in hackathons and building small side projects.
       </p>
       <div class="skills">
         <span>HTML5</span>
         <span>CSS3</span>
         <span>Responsive Design</span>
-        <span>UI/UX Basics</span>
+        <span>Git & GitHub</span>
+        <span>Problem Solving</span>
+        <span>UI Basics</span>
       </div>
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="section bg-light">
+  <!-- Projects Section with Thumbnails -->
+  <section id="projects" class="section bg-alt">
     <div class="container">
       <h2>Featured Projects</h2>
       <div class="project-grid">
         
         <article class="card">
-          <h3>Project One</h3>
-          <p>A short description of what this project does and the tools you used to build it.</p>
-          <a href="#" class="card-link">Live Demo &rarr;</a>
+          <img src="https://placehold.co" alt="Project One Screenshot" class="card-img">
+          <div class="card-body">
+            <h3>Personal Task Tracker</h3>
+            <p>A clean layout built to organize daily study goals and homework assignments using semantic HTML and CSS Grid.</p>
+            <div class="card-links">
+              <a href="#">Live Demo &rarr;</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
         </article>
 
         <article class="card">
-          <h3>Project Two</h3>
-          <p>A short description of what this project does and the tools you used to build it.</p>
-          <a href="#" class="card-link">Live Demo &rarr;</a>
+          <img src="https://placehold.co" alt="Project Two Screenshot" class="card-img">
+          <div class="card-body">
+            <h3>Product Landing Page</h3>
+            <p>A responsive promotional webpage featuring custom pricing cards, smooth scrolling, and mobile-first styling.</p>
+            <div class="card-links">
+              <a href="#">Live Demo &rarr;</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
         </article>
 
         <article class="card">
-          <h3>Project Three</h3>
-          <p>A short description of what this project does and the tools you used to build it.</p>
-          <a href="#" class="card-link">Live Demo &rarr;</a>
+          <img src="https://placehold.co" alt="Project Three Screenshot" class="card-img">
+          <div class="card-body">
+            <h3>College Club Website</h3>
+            <p>A multi-section event and announcement page designed for a student coding club to showcase upcoming workshops.</p>
+            <div class="card-links">
+              <a href="#">Live Demo &rarr;</a>
+              <a href="#">Source Code</a>
+            </div>
+          </div>
         </article>
 
       </div>
     </div>
   </section>
 
-  <!-- Contact & Footer -->
-  <footer id="contact" class="footer">
+  <!-- Experience & Education Timeline -->
+  <section id="experience" class="section">
+    <div class="container">
+      <h2>Experience & Education</h2>
+      <div class="timeline">
+        
+        <div class="timeline-item">
+          <span class="timeline-date">2025 – Present</span>
+          <h3>Frontend Web Development Learner</h3>
+          <h4>Self-Paced & Online Bootcamps</h4>
+          <p>Building responsive layouts, practicing Flexbox and CSS Grid, and publishing open-source beginner projects on GitHub.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">2024 – Present</span>
+          <h3>B.Tech / B.Sc. in Computer Science</h3>
+          <h4>Your University or College Name</h4>
+          <p>Coursework in Programming Fundamentals, Data Structures, and Web Technologies. Active member of the campus tech club.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span class="timeline-date">Summer 2024</span>
+          <h3>Student Volunteer & Event Coordinator</h3>
+          <h4>Annual College Tech Fest</h4>
+          <p>Helped organize beginner coding challenges and assisted over 100 participants with setup and troubleshooting.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Styled Contact Form Section -->
+  <section id="contact" class="section bg-alt">
     <div class="container">
       <h2>Get In Touch</h2>
-      <p>Interested in working together or just want to say hello?</p>
-      <a href="mailto:youremail@example.com" class="btn">Email Me</a>
+      <p class="section-desc">Have a question, project idea, or internship opportunity? Send me a message below.</p>
+      
+      <!-- Note: Replace action="#" with a free form endpoint like Formspree.io to receive real emails -->
+      <form class="contact-form" action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Alex Rivera" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" name="email" placeholder="alex@example.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
       <div class="socials">
         <a href="#">GitHub</a>
         <a href="#">LinkedIn</a>
-        <a href="#">Twitter / X</a>
+        <a href="mailto:youremail@example.com">Email</a>
       </div>
-      <p class="copyright">&copy; 2026 Your Name. All rights reserved.</p>
+      <p class="copyright">&copy; 2026 Your Name. Built with HTML & CSS.</p>
     </div>
   </footer>
 
